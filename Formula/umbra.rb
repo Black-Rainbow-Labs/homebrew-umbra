@@ -7,28 +7,28 @@
 class Umbra < Formula
   desc "Small coding agent for the terminal and for editors that speak ACP"
   homepage "https://github.com/Black-Rainbow-Labs/umbra"
-  version "1.3.0"
+  version "1.4.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/Black-Rainbow-Labs/umbra/releases/download/v1.3.0/umbra-aarch64-apple-darwin.tar.gz"
-      sha256 "5b5ce799e2cf9f056876e521526c51d07fd03e08c4276cab0ec4065d6749b482"
+      url "https://github.com/Black-Rainbow-Labs/umbra/releases/download/v1.4.0/umbra-aarch64-apple-darwin.tar.gz"
+      sha256 "47754c0763fa34820c70c21fa8a1c8d20903ac54e45930e43160ca44fae71408"
     end
     on_intel do
-      url "https://github.com/Black-Rainbow-Labs/umbra/releases/download/v1.3.0/umbra-x86_64-apple-darwin.tar.gz"
-      sha256 "e59f54b5a3d286e7d457ea1db53d74af9f1546b479f3e8b70bd27c1dc978eed2"
+      url "https://github.com/Black-Rainbow-Labs/umbra/releases/download/v1.4.0/umbra-x86_64-apple-darwin.tar.gz"
+      sha256 "1b1a83c952994d3371ebe0bdc3d49ff06a6d0e46e07712ca14504e6905582ec4"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Black-Rainbow-Labs/umbra/releases/download/v1.3.0/umbra-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "070d0a6e250d48ccf82f6f6c838e81f1baa6894208763a2d8a1da960b960716e"
+      url "https://github.com/Black-Rainbow-Labs/umbra/releases/download/v1.4.0/umbra-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "b7f4eb7611ef8b4545e3806b1f48e0bcd0c2a74217217c8784bc1adcbf3ef5b0"
     end
     on_intel do
-      url "https://github.com/Black-Rainbow-Labs/umbra/releases/download/v1.3.0/umbra-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "56246191a531986dd6c375bdfc9ccb76d36bb17d1c9c5e9657bc568f023305a3"
+      url "https://github.com/Black-Rainbow-Labs/umbra/releases/download/v1.4.0/umbra-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "d52a49f5a437a50b2f0fb6ccca207d577b6bc1ac4d7bb857febea56ea10708f1"
     end
   end
 
